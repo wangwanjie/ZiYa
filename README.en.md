@@ -5,36 +5,44 @@
 <p align="center">Learn Chinese characters one at a time · iPhone / iPad / Mac<br>
 <a href="https://ziya.vanjay.cn/?lang=en">Website</a> · <a href="https://github.com/wangwanjie/ZiYa/releases/latest">Download</a> · <a href="README.md">简体中文</a></p>
 
-ZiYa is a Chinese character app for children. It teaches one character at a time: a large Kaiti character with pinyin, the character, a word and a sentence read aloud, then a stroke animation. Learned characters move into review and come back after a while.
+ZiYa is a Chinese character app for children. It teaches one character at a time: a large Kaiti character with pinyin, the character, a word and a sentence read aloud, then its strokes, which children can write themselves. Learned characters come back for review a few days later.
 
 ![ZiYa learning page on Mac](assets/shot-learn.webp)
 
 ## Features
 
-- **Library**: 3,500 common characters in 46 units, from a starter stage through Grade 6, or grouped into 100+ themes such as body, animals, plants, food and nature. Search by character, pinyin or word.
-- **Character cards**: large Kaiti character with pinyin; the character, a word and a sentence are read aloud, with replay and slow playback; a stroke animation follows. Some common characters have natural-sounding voice clips (AI-generated); the rest use the system's offline voice.
-- **Review**: shuffle review, or review by theme or grade; learned characters come back at intervals.
-- **Listen & pick quiz**: a parent sets the number of questions (5–50) and the level (Basic / Intermediate / Challenge). Questions only use characters the child has learned. Mistakes are recorded quietly and reviewed at the end.
-- **Growth report and parent center**: progress and past mistakes; daily goal, quiz defaults and review style.
+- **Lessons**: 3,500 common characters from a starter stage through Grade 6, split into 458 short lessons of mostly 5–8 characters, or grouped into 48 themes such as body, animals, plants and daily life.
+- **Character cards**: large Kaiti character with pinyin; the character, a word and a sentence are read aloud. 325 common characters have natural-sounding voice clips (AI-generated); the rest use the system's offline voice.
+- **Real stroke order and writing**: strokes are shown one by one in the standard order; children can trace or write from memory with a finger or mouse and get hints.
+- **Spaced review**: characters return after 1, 2, 4, 7, 15 and 30 days; missed ones go to a mistakes list.
+- **Quiz**: listen and pick, choose the pinyin, fill in the blank, or match a picture. A parent sets the length (5–50), range and level; only learned characters are used, and mistakes are reviewed at the end.
+- **Library**: search by character, pinyin or word; filter by grade and progress; select several at once.
+- **Growth tree and report**: each learned character grows a leaf; see daily progress and upcoming reviews.
+- **Pinyin chart**: initials, finals and whole syllables, tap to hear.
+- **Parent center**: daily goal, rest reminders, progress backup and restore.
 - **Five skins**: Sprout, Ink, Island, Candy, Starlight.
-- **Keyboard on Mac**: Space to play / pause, ← → to switch characters, R to replay, S to play strokes, ⌘F to find.
+- **Keyboard on Mac**: Space to read / stop, ← → to switch characters, R to hear the character, S for strokes, W to write, ⌘F to find.
 
 The app's interface and content are in Simplified Chinese.
 
 ## Download & install
 
-Current version **1.2**, available on [Releases](https://github.com/wangwanjie/ZiYa/releases/latest).
+Current version **2.0**, available on [Releases](https://github.com/wangwanjie/ZiYa/releases/latest).
 
 | Platform | File | Requires | Notes |
 |---|---|---|---|
 | Mac | [ZiYa-macOS.dmg](https://github.com/wangwanjie/ZiYa/releases/latest/download/ZiYa-macOS.dmg) | macOS 12 or later | Universal (Apple silicon / Intel), signed with Developer ID and notarized by Apple. Open the DMG and drag 字芽 into Applications. |
-| iPhone / iPad | [ZiYa.ipa](https://github.com/wangwanjie/ZiYa/releases/latest/download/ZiYa.ipa) | iOS / iPadOS 14.8 or later | Development-signed: **it installs only on devices registered to the developer's account**; other devices will refuse it. You can try re-signing it with your own Apple ID using AltStore, Sideloadly or similar tools; whether that works depends on the tool and device. The current signature is valid until April 2027. |
+| iPhone / iPad | [ZiYa.ipa](https://github.com/wangwanjie/ZiYa/releases/latest/download/ZiYa.ipa) | iOS / iPadOS 15 or later | Development-signed: **it installs only on devices registered to the developer's account**; other devices will refuse it. You can try re-signing it with your own Apple ID using AltStore, Sideloadly or similar tools; whether that works depends on the tool and device. The current signature is valid until April 2027. |
 
 ZiYa is not on the App Store.
 
 ## Privacy
 
 No account and no internet connection needed. Progress, settings and quiz history stay on the device. No ads, analytics, third-party tracking or in-app purchases.
+
+## Character shapes
+
+Glyphs and stroke data come from [Make Me a Hanzi](https://github.com/skishore/makemeahanzi) and [Hanzi Writer](https://github.com/chanind/hanzi-writer-data), derived from Arphic PL KaitiM and used under the Arphic Public License; the full text is in the app's parent center.
 
 ## Feedback
 
