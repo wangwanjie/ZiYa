@@ -273,6 +273,7 @@ h2 { font-size: clamp(28px, 3.6vw, 40px); letter-spacing: .01em; }
 .dl-card li { position: relative; padding-left: 22px; margin: 8px 0; color: var(--text-soft); font-size: 15.5px; }
 .dl-card li::before { content: ""; position: absolute; left: 2px; top: .62em; width: 9px; height: 9px; border-radius: 0 100% 0 100%; background: var(--leaf); }
 .dl-card .btn { align-self: flex-start; }
+.dl-btns { display: flex; flex-wrap: wrap; gap: 12px; }
 .dl-foot { margin-top: 26px; color: var(--muted); font-size: 15px; }
 
 /* 页脚 */

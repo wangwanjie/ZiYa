@@ -19,7 +19,9 @@ ZiYa is a Chinese character app for children. It teaches one character at a time
 - **Library**: search by character, pinyin or word; filter by grade and progress; select several at once.
 - **Growth tree and report**: each learned character grows a leaf; see daily progress and upcoming reviews.
 - **Pinyin chart**: initials, finals and whole syllables, tap to hear.
-- **Parent center**: daily goal, rest reminders, progress backup and restore.
+- **Several children**: one profile per child with its own name, avatar, progress, goal and skin; switch from the home screen.
+- **Moving devices**: export everything as one `.ziya` file and open it on the new device; if both devices have progress, merge them.
+- **Parent center**: profiles, daily goal, rest reminders, export and import, behind a parent check.
 - **Five skins**: Sprout, Ink, Island, Candy, Starlight.
 - **Keyboard on Mac**: Space to read / stop, ← → to switch characters, R to hear the character, S for strokes, W to write, ⌘F to find.
 
@@ -27,18 +29,21 @@ The app's interface and content are in Simplified Chinese.
 
 ## Download & install
 
-Current version **2.0**, available on [Releases](https://github.com/wangwanjie/ZiYa/releases/latest).
+Current version **2.1**, available on [Releases](https://github.com/wangwanjie/ZiYa/releases/latest).
 
 | Platform | File | Requires | Notes |
 |---|---|---|---|
-| Mac | [ZiYa-macOS.dmg](https://github.com/wangwanjie/ZiYa/releases/latest/download/ZiYa-macOS.dmg) | macOS 12 or later | Universal (Apple silicon / Intel), signed with Developer ID and notarized by Apple. Open the DMG and drag 字芽 into Applications. |
+| Mac (Apple silicon) | [ZiYa_arm64.dmg](https://github.com/wangwanjie/ZiYa/releases/latest/download/ZiYa_arm64.dmg) | macOS 12 or later | Signed with Developer ID and notarized by Apple. Open the DMG and drag 字芽 into Applications. |
+| Mac (Intel) | [ZiYa_x86_64.dmg](https://github.com/wangwanjie/ZiYa/releases/latest/download/ZiYa_x86_64.dmg) | macOS 12 or later | Same as above. |
 | iPhone / iPad | [ZiYa.ipa](https://github.com/wangwanjie/ZiYa/releases/latest/download/ZiYa.ipa) | iOS / iPadOS 15 or later | Development-signed: **it installs only on devices registered to the developer's account**; other devices will refuse it. You can try re-signing it with your own Apple ID using AltStore, Sideloadly or similar tools; whether that works depends on the tool and device. The current signature is valid until April 2027. |
+
+Not sure which Mac you have? Choose Apple menu → About This Mac: Apple M-series means arm64, Intel means x86_64.
 
 ZiYa is not on the App Store.
 
 ## Privacy
 
-No account and no internet connection needed. Progress, settings and quiz history stay on the device. No ads, analytics, third-party tracking or in-app purchases.
+No account and no internet connection needed. Progress, settings and quiz history stay on the device unless you export them. No ads, analytics, third-party tracking or in-app purchases.
 
 ## Character shapes
 
